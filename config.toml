@@ -1,0 +1,4 @@
+project_id = "rayyak"
+
+[functions.cleanup-invoice]
+verify_jwt = true
